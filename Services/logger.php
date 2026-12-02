@@ -9,9 +9,9 @@ class Logger
         $this->nombreFicheroLog = $nombreFicheroLog;
     }
 
-    public function log(string $message)
+    public function log(string $mensaje): void
     {
         $timestamp = date('Y-m-d H:i:s');
-        file_put_contents($this->nombreFicheroLog, "[$timestamp] $message" . PHP_EOL, FILE_APPEND);
+        file_put_contents($this->nombreFicheroLog, "[$timestamp] $mensaje" . PHP_EOL, FILE_APPEND);
     }
 }
