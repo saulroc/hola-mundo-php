@@ -12,7 +12,13 @@
             ?>
 
             <?php            
-                echo "<h1>Hola mundo</h1>";            
+                if (isset($_SESSION['user'])) {
+                    echo "<h1>Hola " . htmlspecialchars($_SESSION['user'], ENT_QUOTES, 'UTF-8') . "</h1>";
+                } else {
+                    echo "<h1>Hola mundo</h1>";     
+                }
+                
+                       
                 ?>
             
         </div>

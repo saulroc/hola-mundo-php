@@ -1,3 +1,9 @@
+<?php 
+if (session_status() == PHP_SESSION_NONE) {
+    session_start();
+}
+?>
+
 <!DOCTYPE html>
 <html lang="es">
     <head>
@@ -40,6 +46,7 @@
 
                             if (str_contains($contenidoUsuario, $usuario) && str_contains($contenidoContraseña, $contraseña)) {
                                 
+                                $_SESSION['user'] = $usuario;
                                 echo "<p class='text-success'>¡Hola $usuario, bienvenido!</p>";
 
                             } else {
