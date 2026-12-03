@@ -16,7 +16,7 @@
             <form method="POST" actions="">
                 <div class="form-group">    
                     <label for="edad">Edad:</label>
-                    <input class="form-control" type="number" id="edad" name="edad" placeholder="Escribe tu edad...">
+                    <input class="form-control" type="number" value="<?php echo $_POST['edad'] ?? '' ?>" id="edad" name="edad" placeholder="Escribe tu edad...">
                 </div>
                 
                 <button class="btn btn-primary" type="submit">Comprobar acceso</button>

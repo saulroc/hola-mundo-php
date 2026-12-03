@@ -15,11 +15,11 @@
             <form method="POST" actions="">
                 <div class="form-group">    
                     <label for="primerOperando">Primer operando:</label>
-                    <input class="form-control" type="number" id="primerOperando" name="primerOperando" placeholder="Escribe el primer operador...">
+                    <input class="form-control" type="number" id="primerOperando" value="<?php echo $_POST['primerOperando'] ?? '' ?>" name="primerOperando" placeholder="Escribe el primer operador...">
                 </div>
                 <div class="form-group">
                     <label for="segundoOperando">Segundo operando:</label>
-                    <input class="form-control" type="number" id="segundoOperando" name="segundoOperando" placeholder="Escribe el segundo operador...">
+                    <input class="form-control" type="number" id="segundoOperando" value="<?php echo $_POST['segundoOperando'] ?? '' ?>" name="segundoOperando" placeholder="Escribe el segundo operador...">
                 </div>
 
                 <button class="btn btn-primary" type="submit">Calcular datos</button>
